@@ -48,12 +48,12 @@ Total: **5,369** lines of code across **52** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 1 | 0 | 2 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 1 | 1 | 2 | 0 |
-| 90d | 2026-08-31 | 0 | 0 | 1 | 1 | 3 | 0 |
-| last180d | 2026-06-02 | 0 | 0 | 2 | 3 | 3 | 0 |
-| 360d | 2025-12-04 | 1 | 5 | 3 | 10 | 4 | 0 |
-| last720d | 2024-12-09 | 4 | 24 | 3 | 20 | 8 | 104 |
+| 30d | 2026-10-31 | 0 | 0 | 1 | 0 | 2 | 0 |
+| last60d | 2026-10-01 | 0 | 0 | 1 | 1 | 2 | 0 |
+| 90d | 2026-09-01 | 0 | 0 | 1 | 1 | 3 | 0 |
+| last180d | 2026-06-03 | 0 | 0 | 2 | 3 | 3 | 0 |
+| 360d | 2025-12-05 | 1 | 5 | 3 | 10 | 4 | 9 |
+| last720d | 2024-12-10 | 4 | 24 | 3 | 20 | 8 | 104 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:31:11Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:08:20Z._
