@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4039858,
       "digest": "sha256:89b260765e928638eb0080a2557c91be0a121feaee8d7c3d996a4503372e36d7",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-07T20:58:30Z",
       "updated_at": "2026-12-07T20:58:33Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.1.0/dstask-darwin-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 4247714,
       "digest": "sha256:e438df98b6692dd66fbb8ea2c9a692bc8c1b976af32d4350ef5dd2fbd3ffaf32",
-      "download_count": 17,
+      "download_count": 19,
       "created_at": "2026-12-07T20:58:30Z",
       "updated_at": "2026-12-07T20:58:33Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.1.0/dstask-linux-amd64"
