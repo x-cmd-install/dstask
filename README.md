@@ -14,11 +14,11 @@ x install dstask
 
 ## Code insight
 
-Total: **6,908** lines of code across **57** files in the top 5 languages.
+Total: **6,963** lines of code across **57** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,469 | 438 | 1,646 | 50 |
+| Go | 6,524 | 438 | 1,648 | 50 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -42,44 +42,44 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.2.0` (2026-12-12)
-- **Last commit**: 2026-12-12
+- **Latest**: `v1.3.0` (2026-12-13)
+- **Last commit**: 2026-12-13
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 1,230 · **Forks**: 73 · **Open issues**: 143 · **Contributors**: 32
+- **Stars**: 1,230 · **Forks**: 73 · **Open issues**: 143 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 34 · **Merged PRs**: 87 · **Open PRs**: 1 · **Closed issues**: 117 · **Open issues**: 26 · **Commits**: 1017
+- **Releases**: 35 · **Merged PRs**: 88 · **Open PRs**: 0 · **Closed issues**: 118 · **Open issues**: 25 · **Commits**: 1022
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 2 | 4 | 1 | 2 | 1 | 11 |
-| last60d | 2026-10-13 | 2 | 4 | 1 | 3 | 1 | 11 |
-| 90d | 2026-09-13 | 2 | 4 | 1 | 3 | 1 | 11 |
-| last180d | 2026-06-15 | 2 | 5 | 1 | 5 | 2 | 15 |
-| 360d | 2025-12-17 | 3 | 10 | 1 | 12 | 2 | 30 |
-| last720d | 2024-12-22 | 6 | 27 | 1 | 21 | 4 | 113 |
+| 30d | 2026-11-13 | 3 | 5 | 0 | 3 | 0 | 14 |
+| last60d | 2026-10-14 | 3 | 5 | 0 | 4 | 0 | 14 |
+| 90d | 2026-09-14 | 3 | 5 | 0 | 4 | 0 | 14 |
+| last180d | 2026-06-16 | 3 | 6 | 0 | 6 | 1 | 18 |
+| 360d | 2025-12-18 | 4 | 11 | 0 | 13 | 1 | 33 |
+| last720d | 2024-12-23 | 6 | 28 | 0 | 22 | 3 | 117 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.2.0/checksums.sha256) | 899 B | `other` |
-| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-darwin-amd64) | 3.7 MiB | `native/darwin/x64` |
-| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-darwin-arm64) | 3.6 MiB | `native/darwin/arm64` |
-| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-import-darwin-amd64) | 8.4 MiB | `native/darwin/x64` |
-| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-import-darwin-arm64) | 8.1 MiB | `native/darwin/arm64` |
-| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-import-linux-amd64) | 8.2 MiB | `native/linux/x64` |
-| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-import-linux-arm5) | 7.8 MiB | `native/linux/arm` |
-| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-import-windows-amd64.exe) | 8.6 MiB | `native/win/x64` |
-| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-linux-amd64) | 3.7 MiB | `native/linux/x64` |
-| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-linux-arm5) | 3.4 MiB | `native/linux/arm` |
-| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.2.0/dstask-windows-amd64.exe) | 3.9 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.3.0/checksums.sha256) | 899 B | `other` |
+| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-amd64) | 3.7 MiB | `native/darwin/x64` |
+| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-arm64) | 3.6 MiB | `native/darwin/arm64` |
+| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-amd64) | 8.4 MiB | `native/darwin/x64` |
+| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-arm64) | 8.1 MiB | `native/darwin/arm64` |
+| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-amd64) | 8.2 MiB | `native/linux/x64` |
+| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-arm5) | 7.8 MiB | `native/linux/arm` |
+| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-windows-amd64.exe) | 8.6 MiB | `native/win/x64` |
+| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-amd64) | 3.7 MiB | `native/linux/x64` |
+| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-arm5) | 3.4 MiB | `native/linux/arm` |
+| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-windows-amd64.exe) | 3.9 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -90,4 +90,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:17:44Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:13Z._
