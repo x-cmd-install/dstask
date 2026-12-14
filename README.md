@@ -14,11 +14,11 @@ x install dstask
 
 ## Code insight
 
-Total: **6,963** lines of code across **57** files in the top 5 languages.
+Total: **7,343** lines of code across **59** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,524 | 438 | 1,648 | 50 |
+| Go | 6,904 | 469 | 1,754 | 52 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,230 · **Forks**: 73 · **Open issues**: 143 · **Contributors**: 33
+- **Stars**: 1,230 · **Forks**: 73 · **Open issues**: 144 · **Contributors**: 33
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 88 · **Open PRs**: 0 · **Closed issues**: 118 · **Open issues**: 25 · **Commits**: 1022
+- **Releases**: 35 · **Merged PRs**: 88 · **Open PRs**: 0 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1024
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 3 | 5 | 0 | 3 | 0 | 14 |
-| last60d | 2026-10-14 | 3 | 5 | 0 | 4 | 0 | 14 |
-| 90d | 2026-09-14 | 3 | 5 | 0 | 4 | 0 | 14 |
-| last180d | 2026-06-16 | 3 | 6 | 0 | 6 | 1 | 18 |
-| 360d | 2025-12-18 | 4 | 11 | 0 | 13 | 1 | 33 |
-| last720d | 2024-12-23 | 6 | 28 | 0 | 22 | 3 | 117 |
+| 30d | 2026-11-14 | 3 | 5 | 0 | 3 | 1 | 15 |
+| last60d | 2026-10-15 | 3 | 5 | 0 | 4 | 1 | 15 |
+| 90d | 2026-09-15 | 3 | 5 | 0 | 4 | 1 | 15 |
+| last180d | 2026-06-17 | 3 | 6 | 0 | 6 | 2 | 19 |
+| 360d | 2025-12-19 | 4 | 11 | 0 | 12 | 2 | 34 |
+| last720d | 2024-12-24 | 6 | 28 | 0 | 22 | 4 | 119 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:38:13Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:42:25Z._
