@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 899,
       "digest": "sha256:d3995e64cdec08e7f8e4b3ac87f94f26a72f506f26cd544f6baa6afbb4f56017",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-13T12:57:18Z",
       "updated_at": "2026-12-13T12:57:18Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/checksums.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 3798402,
       "digest": "sha256:e8b5521451636469828d8a8d2db48486ba071023022583bdc4ed8587e51abfee",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-13T12:57:17Z",
       "updated_at": "2026-12-13T12:57:18Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 8642712,
       "digest": "sha256:6bc491a827e1c918bd340c3a6003a46d094665733163c6890381084198d7371c",
-      "download_count": 28,
+      "download_count": 29,
       "created_at": "2026-12-13T12:57:16Z",
       "updated_at": "2026-12-13T12:57:17Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-amd64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3842200,
       "digest": "sha256:95fb8f38089c40b017c8a281c6783a4ab2d341640be285b7244f947c85420850",
-      "download_count": 30,
+      "download_count": 32,
       "created_at": "2026-12-13T12:57:15Z",
       "updated_at": "2026-12-13T12:57:16Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-amd64"
