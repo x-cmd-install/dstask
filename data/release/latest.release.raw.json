@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9011200,
       "digest": "sha256:e43f2ac08167e912cba4bfb1b8b7166b5fcbc30488ddd47e4392d702f770df9e",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-13T12:57:17Z",
       "updated_at": "2026-12-13T12:57:18Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-windows-amd64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 3842200,
       "digest": "sha256:95fb8f38089c40b017c8a281c6783a4ab2d341640be285b7244f947c85420850",
-      "download_count": 32,
+      "download_count": 34,
       "created_at": "2026-12-13T12:57:15Z",
       "updated_at": "2026-12-13T12:57:16Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-amd64"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4059648,
       "digest": "sha256:03a78c49b89f96492aa64a739a3797b1cdb3981774889e9a8aae3a7b959737da",
-      "download_count": 21,
+      "download_count": 22,
       "created_at": "2026-12-13T12:57:15Z",
       "updated_at": "2026-12-13T12:57:16Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-windows-amd64.exe"
