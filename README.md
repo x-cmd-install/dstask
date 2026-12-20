@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,230 · **Forks**: 74 · **Open issues**: 144 · **Contributors**: 33
+- **Stars**: 1,230 · **Forks**: 75 · **Open issues**: 144 · **Contributors**: 33
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 3 | 5 | 1 | 2 | 1 | 15 |
-| last60d | 2026-10-20 | 3 | 5 | 1 | 4 | 1 | 15 |
-| 90d | 2026-09-20 | 3 | 5 | 1 | 4 | 1 | 15 |
-| last180d | 2026-06-22 | 3 | 6 | 1 | 6 | 2 | 19 |
-| 360d | 2025-12-24 | 4 | 11 | 1 | 12 | 2 | 34 |
-| last720d | 2024-12-29 | 6 | 28 | 1 | 22 | 4 | 119 |
+| 30d | 2026-11-20 | 3 | 5 | 1 | 2 | 1 | 15 |
+| last60d | 2026-10-21 | 3 | 5 | 1 | 4 | 1 | 15 |
+| 90d | 2026-09-21 | 3 | 5 | 1 | 4 | 1 | 15 |
+| last180d | 2026-06-23 | 3 | 6 | 1 | 6 | 2 | 19 |
+| 360d | 2025-12-25 | 4 | 11 | 1 | 12 | 2 | 34 |
+| last720d | 2024-12-30 | 6 | 28 | 1 | 22 | 4 | 119 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:34:11Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:29:20Z._
