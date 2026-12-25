@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: dstask
-  visiblename: dstask
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Git-powered personal task tracker
-- repo: homebrew
-  srcname: dstask
-  visiblename: dstask
-  version: 1.0.1
-  origversion: null
-  status: newest
-  summary: Git-powered personal task tracker
 - repo: alpine_edge
   subrepo: testing
   srcname: dstask
@@ -19,7 +5,7 @@
   visiblename: dstask
   version: 1.0.1
   origversion: 1.0.1-r4
-  status: newest
+  status: outdated
   summary: Personal task tracker designed to help you focus
   maintainers:
     - michal@polanski.me
@@ -32,7 +18,7 @@
   visiblename: dstask-bash-completion
   version: 1.0.1
   origversion: 1.0.1-r4
-  status: newest
+  status: outdated
   summary: Bash completions for dstask
   maintainers:
     - michal@polanski.me
@@ -45,7 +31,7 @@
   visiblename: dstask-fish-completion
   version: 1.0.1
   origversion: 1.0.1-r4
-  status: newest
+  status: outdated
   summary: Fish completions for dstask
   maintainers:
     - michal@polanski.me
@@ -58,7 +44,7 @@
   visiblename: dstask-import
   version: 1.0.1
   origversion: 1.0.1-r4
-  status: newest
+  status: outdated
   summary: Import tool for dstask
   maintainers:
     - michal@polanski.me
@@ -71,7 +57,7 @@
   visiblename: dstask-zsh-completion
   version: 1.0.1
   origversion: 1.0.1-r4
-  status: newest
+  status: outdated
   summary: Zsh completions for dstask
   maintainers:
     - michal@polanski.me
@@ -81,10 +67,10 @@
   srcname: dstask
   binname: dstask
   visiblename: dstask
-  version: 1.0.1
-  origversion: 1.0.1-2
+  version: 1.3.0
+  origversion: 1.3.0-1
   status: newest
-  summary: Git-powered terminal-based todo/note manager with full markdown note for each task
+  summary: Git-powered terminal-based todo/note manager with a markdown note page per task
   maintainers:
     - kseistrup@aur
   licenses:
@@ -93,8 +79,8 @@
   srcname: dstask-bin
   binname: dstask-bin
   visiblename: dstask-bin
-  version: 1.0.1
-  origversion: 1.0.1-1
+  version: 1.3.0
+  origversion: 1.3.0-1
   status: newest
   summary: A terminal-based TODO manager with git-based sync + markdown notes per task
   maintainers:
@@ -105,8 +91,8 @@
   srcname: dstask-git
   binname: dstask-git
   visiblename: dstask-git
-  version: 1.0.1.r7.g7ee599a
-  origversion: 1.0.1.r7.g7ee599a-1
+  version: 1.1.0.r0.g45183c5
+  origversion: 1.1.0.r0.g45183c5-2
   status: rolling
   summary: Git-powered terminal-based todo/note manager with full markdown note for each task (development version)
   maintainers:
@@ -118,7 +104,7 @@
   binname: dstask
   visiblename: deskutils/dstask
   version: "0.26"
-  origversion: "0.26_41"
+  origversion: "0.26_42"
   status: outdated
   summary: Single binary terminal-based TODO manager with git-based sync
   maintainers:
@@ -131,13 +117,27 @@
   visiblename: dstask
   version: 1.0.1
   origversion: null
-  status: newest
+  status: outdated
   summary: CLI-based TODO manager with git-based sync + markdown notes per task
+- repo: homebrew
+  srcname: dstask
+  visiblename: dstask
+  version: 1.3.0
+  origversion: null
+  status: newest
+  summary: Git-powered personal task tracker
+- repo: homebrew
+  srcname: dstask
+  visiblename: dstask
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Git-powered personal task tracker
 - repo: macports
   srcname: office/dstask
   binname: dstask
   visiblename: dstask
-  version: 1.0.1
+  version: 1.3.0
   origversion: null
   status: newest
   summary: Single binary terminal-based TODO manager with git-based sync + markdown notes per task
@@ -196,7 +196,19 @@
   visiblename: dstask
   version: 1.0.1
   origversion: null
-  status: newest
+  status: outdated
+  summary: Command line todo list with super-reliable git sync
+  maintainers:
+    - remi+nixpkgs@dupre.io
+    - stianlagstad@gmail.com
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: dstask
+  visiblename: dstask
+  version: 1.0.1
+  origversion: null
+  status: outdated
   summary: Command line todo list with super-reliable git sync
   maintainers:
     - remi+nixpkgs@dupre.io
@@ -206,12 +218,48 @@
 - repo: nix_unstable
   srcname: dstask
   visiblename: dstask
-  version: 1.0.1
+  version: 1.1.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Command line todo list with super-reliable git sync
   maintainers:
     - remi+nixpkgs@dupre.io
     - stianlagstad@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dstask
+  binname: dstask
+  visiblename: dstask
+  version: 1.3.0
+  origversion: 1.3.0-1
+  status: newest
+  summary: Git-powered terminal-based todo/note manager with a markdown note page per task
+  maintainers:
+    - kseistrup@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dstask-bin
+  binname: dstask-bin
+  visiblename: dstask-bin
+  version: 1.3.0
+  origversion: 1.3.0-1
+  status: newest
+  summary: A terminal-based TODO manager with git-based sync + markdown notes per task
+  maintainers:
+    - vitaliikuzhdin@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: dstask-git
+  binname: dstask-git
+  visiblename: dstask-git
+  version: 1.1.0.r0.g45183c5
+  origversion: 1.1.0.r0.g45183c5-2
+  status: rolling
+  summary: Git-powered terminal-based todo/note manager with full markdown note for each task (development version)
+  maintainers:
+    - kseistrup@aur
   licenses:
     - MIT
