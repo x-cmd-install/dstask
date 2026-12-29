@@ -14,11 +14,11 @@ x install dstask
 
 ## Code insight
 
-Total: **7,343** lines of code across **59** files in the top 5 languages.
+Total: **7,511** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,904 | 469 | 1,754 | 52 |
+| Go | 7,072 | 484 | 1,801 | 53 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.3.0` (2026-12-13)
-- **Last commit**: 2026-12-13
+- **Last commit**: 2026-12-28
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 1,231 · **Forks**: 77 · **Open issues**: 144 · **Contributors**: 33
+- **Stars**: 1,231 · **Forks**: 77 · **Open issues**: 144 · **Contributors**: 35
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 88 · **Open PRs**: 4 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1024
+- **Releases**: 35 · **Merged PRs**: 91 · **Open PRs**: 1 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1031
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 3 | 4 | 4 | 1 | 1 | 13 |
-| last60d | 2026-10-29 | 3 | 5 | 4 | 4 | 1 | 15 |
-| 90d | 2026-09-29 | 3 | 5 | 4 | 4 | 1 | 15 |
-| last180d | 2026-07-01 | 3 | 5 | 4 | 6 | 2 | 17 |
-| 360d | 2026-01-02 | 4 | 11 | 4 | 10 | 2 | 34 |
-| last720d | 2025-01-07 | 6 | 28 | 4 | 22 | 4 | 119 |
+| 30d | 2026-11-29 | 3 | 7 | 1 | 1 | 1 | 17 |
+| last60d | 2026-10-30 | 3 | 8 | 1 | 3 | 1 | 19 |
+| 90d | 2026-09-30 | 3 | 8 | 1 | 4 | 1 | 19 |
+| last180d | 2026-07-02 | 3 | 8 | 1 | 6 | 2 | 21 |
+| 360d | 2026-01-03 | 4 | 14 | 1 | 10 | 2 | 38 |
+| last720d | 2025-01-08 | 6 | 31 | 1 | 22 | 4 | 126 |
 
 ## Release assets
 
@@ -81,6 +81,16 @@ Lowest-scoring checks:
 | [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-arm5) | 3.4 MiB | `native/linux/arm` |
 | [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-windows-amd64.exe) | 3.9 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **23** distros on [repology.org](https://repology.org/project/dstask). **6** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.3.0` | ✅ latest |
+| Nix unstable | `1.1.0` | ⚠️ outdated |
+| Alpine edge | `1.0.1` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `dstask` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +100,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:20Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:35:15Z._
