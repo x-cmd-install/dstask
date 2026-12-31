@@ -67,8 +67,8 @@
   srcname: dstask
   binname: dstask
   visiblename: dstask
-  version: 1.3.0
-  origversion: 1.3.0-1
+  version: 1.4.0
+  origversion: 1.4.0-1
   status: newest
   summary: Git-powered terminal-based todo/note manager with a markdown note page per task
   maintainers:
@@ -81,7 +81,7 @@
   visiblename: dstask-bin
   version: 1.3.0
   origversion: 1.3.0-1
-  status: newest
+  status: outdated
   summary: A terminal-based TODO manager with git-based sync + markdown notes per task
   maintainers:
     - vitaliikuzhdin@aur
@@ -122,7 +122,7 @@
 - repo: homebrew
   srcname: dstask
   visiblename: dstask
-  version: 1.3.0
+  version: 1.4.0
   origversion: null
   status: newest
   summary: Git-powered personal task tracker
@@ -137,7 +137,7 @@
   srcname: office/dstask
   binname: dstask
   visiblename: dstask
-  version: 1.3.0
+  version: 1.4.0
   origversion: null
   status: newest
   summary: Single binary terminal-based TODO manager with git-based sync + markdown notes per task
@@ -233,7 +233,7 @@
   visiblename: dstask
   version: 1.3.0
   origversion: 1.3.0-1
-  status: newest
+  status: outdated
   summary: Git-powered terminal-based todo/note manager with a markdown note page per task
   maintainers:
     - kseistrup@aur
@@ -245,7 +245,7 @@
   visiblename: dstask-bin
   version: 1.3.0
   origversion: 1.3.0-1
-  status: newest
+  status: outdated
   summary: A terminal-based TODO manager with git-based sync + markdown notes per task
   maintainers:
     - vitaliikuzhdin@aur
