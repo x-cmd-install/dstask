@@ -14,11 +14,11 @@ x install dstask
 
 ## Code insight
 
-Total: **7,511** lines of code across **60** files in the top 5 languages.
+Total: **7,599** lines of code across **60** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,072 | 484 | 1,801 | 53 |
+| Go | 7,160 | 488 | 1,828 | 53 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -42,52 +42,52 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.3.0` (2026-12-13)
-- **Last commit**: 2026-12-28
+- **Latest**: `v1.4.0` (2026-12-30)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 1,233 · **Forks**: 79 · **Open issues**: 144 · **Contributors**: 35
+- **Stars**: 1,233 · **Forks**: 81 · **Open issues**: 144 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 35 · **Merged PRs**: 91 · **Open PRs**: 4 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1031
+- **Releases**: 36 · **Merged PRs**: 94 · **Open PRs**: 8 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1038
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 7 | 4 | 1 | 1 | 17 |
-| last60d | 2026-10-31 | 3 | 8 | 4 | 3 | 1 | 19 |
-| 90d | 2026-10-01 | 3 | 8 | 4 | 4 | 1 | 19 |
-| last180d | 2026-07-03 | 3 | 8 | 4 | 6 | 2 | 21 |
-| 360d | 2026-01-04 | 4 | 14 | 4 | 10 | 2 | 38 |
-| last720d | 2025-01-09 | 6 | 31 | 4 | 22 | 4 | 126 |
+| 30d | 2026-12-01 | 4 | 10 | 8 | 1 | 1 | 21 |
+| last60d | 2026-11-01 | 4 | 11 | 8 | 3 | 1 | 23 |
+| 90d | 2026-10-02 | 4 | 11 | 8 | 4 | 1 | 23 |
+| last180d | 2026-07-04 | 4 | 11 | 8 | 6 | 2 | 25 |
+| 360d | 2026-01-05 | 5 | 17 | 8 | 10 | 2 | 42 |
+| last720d | 2025-01-10 | 7 | 34 | 8 | 22 | 4 | 133 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.3.0/checksums.sha256) | 899 B | `other` |
-| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-amd64) | 3.7 MiB | `native/darwin/x64` |
-| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-arm64) | 3.6 MiB | `native/darwin/arm64` |
-| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-amd64) | 8.4 MiB | `native/darwin/x64` |
-| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-arm64) | 8.1 MiB | `native/darwin/arm64` |
-| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-amd64) | 8.2 MiB | `native/linux/x64` |
-| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-arm5) | 7.8 MiB | `native/linux/arm` |
-| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-windows-amd64.exe) | 8.6 MiB | `native/win/x64` |
-| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-amd64) | 3.7 MiB | `native/linux/x64` |
-| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-arm5) | 3.4 MiB | `native/linux/arm` |
-| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-windows-amd64.exe) | 3.9 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.4.0/checksums.sha256) | 899 B | `other` |
+| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-darwin-amd64) | 4.0 MiB | `native/darwin/x64` |
+| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-darwin-arm64) | 3.9 MiB | `native/darwin/arm64` |
+| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-darwin-amd64) | 8.8 MiB | `native/darwin/x64` |
+| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-darwin-arm64) | 8.4 MiB | `native/darwin/arm64` |
+| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-linux-amd64) | 8.6 MiB | `native/linux/x64` |
+| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-linux-arm5) | 8.1 MiB | `native/linux/arm` |
+| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-windows-amd64.exe) | 8.9 MiB | `native/win/x64` |
+| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-amd64) | 4.0 MiB | `native/linux/x64` |
+| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-arm5) | 3.7 MiB | `native/linux/arm` |
+| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-windows-amd64.exe) | 4.2 MiB | `native/win/x64` |
 
 ## Distribution status
 
-Reported by **23** distros on [repology.org](https://repology.org/project/dstask). **6** are ✅ on the latest upstream release, **14** are ⚠️ on an older version.
+Reported by **23** distros on [repology.org](https://repology.org/project/dstask). **3** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
-| Homebrew | `1.3.0` | ✅ latest |
+| Homebrew | `1.4.0` | ✅ latest |
 | Nix unstable | `1.1.0` | ⚠️ outdated |
 | Alpine edge | `1.0.1` | ⚠️ outdated |
 
@@ -100,4 +100,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:00:17Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:00:21Z._

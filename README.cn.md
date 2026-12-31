@@ -14,11 +14,11 @@ x install dstask
 
 ## 代码洞察
 
-合计: **7,511** 行代码（覆盖前 5 种语言、共 **60** 个文件）。
+合计: **7,599** 行代码（覆盖前 5 种语言、共 **60** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 7,072 | 484 | 1,801 | 53 |
+| Go | 7,160 | 488 | 1,828 | 53 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -42,52 +42,52 @@ x install dstask
 
 ## 发布
 
-- **最新版本**: `v1.3.0` (2026-12-13)
-- **最近提交**: 2026-12-28
+- **最新版本**: `v1.4.0` (2026-12-30)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 1,233 · **Fork**: 79 · **开放 issue**: 144 · **贡献者**: 35
+- **Star**: 1,233 · **Fork**: 81 · **开放 issue**: 144 · **贡献者**: 37
 
 ## 累计统计
 
-- **发布数**: 35 · **已合并 PR**: 91 · **开放 PR**: 4 · **已关闭 issue**: 118 · **开放 issue**: 26 · **提交数**: 1031
+- **发布数**: 36 · **已合并 PR**: 94 · **开放 PR**: 8 · **已关闭 issue**: 118 · **开放 issue**: 26 · **提交数**: 1038
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 3 | 7 | 4 | 1 | 1 | 17 |
-| last60d | 2026-10-31 | 3 | 8 | 4 | 3 | 1 | 19 |
-| 90d | 2026-10-01 | 3 | 8 | 4 | 4 | 1 | 19 |
-| last180d | 2026-07-03 | 3 | 8 | 4 | 6 | 2 | 21 |
-| 360d | 2026-01-04 | 4 | 14 | 4 | 10 | 2 | 38 |
-| last720d | 2025-01-09 | 6 | 31 | 4 | 22 | 4 | 126 |
+| 30d | 2026-12-01 | 4 | 10 | 8 | 1 | 1 | 21 |
+| last60d | 2026-11-01 | 4 | 11 | 8 | 3 | 1 | 23 |
+| 90d | 2026-10-02 | 4 | 11 | 8 | 4 | 1 | 23 |
+| last180d | 2026-07-04 | 4 | 11 | 8 | 6 | 2 | 25 |
+| 360d | 2026-01-05 | 5 | 17 | 8 | 10 | 2 | 42 |
+| last720d | 2025-01-10 | 7 | 34 | 8 | 22 | 4 | 133 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.3.0/checksums.sha256) | 899 B | `other` |
-| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-amd64) | 3.7 MiB | `native/darwin/x64` |
-| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-darwin-arm64) | 3.6 MiB | `native/darwin/arm64` |
-| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-amd64) | 8.4 MiB | `native/darwin/x64` |
-| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-darwin-arm64) | 8.1 MiB | `native/darwin/arm64` |
-| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-amd64) | 8.2 MiB | `native/linux/x64` |
-| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-linux-arm5) | 7.8 MiB | `native/linux/arm` |
-| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-import-windows-amd64.exe) | 8.6 MiB | `native/win/x64` |
-| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-amd64) | 3.7 MiB | `native/linux/x64` |
-| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-linux-arm5) | 3.4 MiB | `native/linux/arm` |
-| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.3.0/dstask-windows-amd64.exe) | 3.9 MiB | `native/win/x64` |
+| [checksums.sha256](https://github.com/naggie/dstask/releases/download/v1.4.0/checksums.sha256) | 899 B | `other` |
+| [dstask-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-darwin-amd64) | 4.0 MiB | `native/darwin/x64` |
+| [dstask-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-darwin-arm64) | 3.9 MiB | `native/darwin/arm64` |
+| [dstask-import-darwin-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-darwin-amd64) | 8.8 MiB | `native/darwin/x64` |
+| [dstask-import-darwin-arm64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-darwin-arm64) | 8.4 MiB | `native/darwin/arm64` |
+| [dstask-import-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-linux-amd64) | 8.6 MiB | `native/linux/x64` |
+| [dstask-import-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-linux-arm5) | 8.1 MiB | `native/linux/arm` |
+| [dstask-import-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-windows-amd64.exe) | 8.9 MiB | `native/win/x64` |
+| [dstask-linux-amd64](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-amd64) | 4.0 MiB | `native/linux/x64` |
+| [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-arm5) | 3.7 MiB | `native/linux/arm` |
+| [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-windows-amd64.exe) | 4.2 MiB | `native/win/x64` |
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/dstask) 上共有 **23** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**14** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/dstask) 上共有 **23** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
-| Homebrew | `1.3.0` | ✅ latest |
+| Homebrew | `1.4.0` | ✅ latest |
 | Nix unstable | `1.1.0` | ⚠️ outdated |
 | Alpine edge | `1.0.1` | ⚠️ outdated |
 
@@ -100,4 +100,4 @@ dstask 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T07:00:19Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T07:00:23Z._
