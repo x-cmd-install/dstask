@@ -14,11 +14,11 @@ x install dstask
 
 ## 代码洞察
 
-合计: **7,599** 行代码（覆盖前 5 种语言、共 **60** 个文件）。
+合计: **7,721** 行代码（覆盖前 5 种语言、共 **61** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 7,160 | 488 | 1,828 | 53 |
+| Go | 7,282 | 496 | 1,864 | 54 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -26,13 +26,13 @@ x install dstask
 
 ## OpenSSF Scorecard 评分
 
-总评分: **3.8 / 10**
+总评分: **5.1 / 10**
 
 评分最低的几项:
 
-- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -43,27 +43,27 @@ x install dstask
 ## 发布
 
 - **最新版本**: `v1.4.0` (2026-12-30)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 11 个
 
 ## 流行度
 
-- **Star**: 1,233 · **Fork**: 81 · **开放 issue**: 144 · **贡献者**: 37
+- **Star**: 1,233 · **Fork**: 82 · **开放 issue**: 144 · **贡献者**: 39
 
 ## 累计统计
 
-- **发布数**: 36 · **已合并 PR**: 94 · **开放 PR**: 8 · **已关闭 issue**: 118 · **开放 issue**: 26 · **提交数**: 1038
+- **发布数**: 36 · **已合并 PR**: 102 · **开放 PR**: 2 · **已关闭 issue**: 118 · **开放 issue**: 26 · **提交数**: 1056
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 4 | 10 | 8 | 1 | 1 | 21 |
-| last60d | 2026-11-01 | 4 | 11 | 8 | 3 | 1 | 23 |
-| 90d | 2026-10-02 | 4 | 11 | 8 | 4 | 1 | 23 |
-| last180d | 2026-07-04 | 4 | 11 | 8 | 6 | 2 | 25 |
-| 360d | 2026-01-05 | 5 | 17 | 8 | 10 | 2 | 42 |
-| last720d | 2025-01-10 | 7 | 34 | 8 | 22 | 4 | 133 |
+| 30d | 2026-12-02 | 4 | 18 | 2 | 1 | 1 | 31 |
+| last60d | 2026-11-02 | 4 | 19 | 2 | 3 | 1 | 33 |
+| 90d | 2026-10-03 | 4 | 19 | 2 | 4 | 1 | 33 |
+| last180d | 2026-07-05 | 4 | 19 | 2 | 6 | 2 | 35 |
+| 360d | 2026-01-06 | 5 | 25 | 2 | 10 | 2 | 52 |
+| last720d | 2025-01-11 | 7 | 42 | 2 | 22 | 4 | 151 |
 
 ## Release 资产
 
@@ -81,16 +81,6 @@ x install dstask
 | [dstask-linux-arm5](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-arm5) | 3.7 MiB | `native/linux/arm` |
 | [dstask-windows-amd64.exe](https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-windows-amd64.exe) | 4.2 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/dstask) 上共有 **23** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `1.4.0` | ✅ latest |
-| Nix unstable | `1.1.0` | ⚠️ outdated |
-| Alpine edge | `1.0.1` | ⚠️ outdated |
-
 ## 改进这些数据
 
 dstask 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `dstask` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +90,4 @@ dstask 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:00:23Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:26:11Z._
