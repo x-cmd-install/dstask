@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 899,
       "digest": "sha256:07dbad09b290b20b1e01fae5edfa210b4269efe96117f6eb83cc43a50d2027b1",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-30T10:46:20Z",
       "updated_at": "2026-12-30T10:46:20Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/checksums.sha256"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 4084130,
       "digest": "sha256:fe8c77f7d197e0d2cb6488df32b2abee565fc94154a54128b7bea36851437855",
-      "download_count": 83,
+      "download_count": 87,
       "created_at": "2026-12-30T10:46:13Z",
       "updated_at": "2026-12-30T10:46:14Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-darwin-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 9344512,
       "digest": "sha256:ae0f8fd6d3f473f7f2d73c73522f5efa4712d0883e0a7a5a01d673a94bbef786",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-12-30T10:46:15Z",
       "updated_at": "2026-12-30T10:46:16Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-import-windows-amd64.exe"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 4153496,
       "digest": "sha256:761c24d5f9d5e79aa9158935c7a2e7a082b301a5f1432b7293a5db278d16c0f5",
-      "download_count": 269,
+      "download_count": 291,
       "created_at": "2026-12-30T10:46:13Z",
       "updated_at": "2026-12-30T10:46:20Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 3866776,
       "digest": "sha256:053c95146e92448b17d63f45005d3a7a4215b3635c25602cbd4723260975e730",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-30T10:46:17Z",
       "updated_at": "2026-12-30T10:46:19Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-linux-arm5"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 4367872,
       "digest": "sha256:b79ad81d173d83ae0c16cdb5af48bcfdf3e414697dbca66b0edf67fb4ed31bfe",
-      "download_count": 143,
+      "download_count": 153,
       "created_at": "2026-12-30T10:46:13Z",
       "updated_at": "2026-12-30T10:46:20Z",
       "browser_download_url": "https://github.com/naggie/dstask/releases/download/v1.4.0/dstask-windows-amd64.exe"

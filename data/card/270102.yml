@@ -1,0 +1,250 @@
+about:
+  description: "Git powered terminal-based todo/note manager --  markdown note page per task. Single binary!"
+  license: MIT
+  homepage: https://calbryant.uk/blog/dstask-a-taskwarrior-alternative/
+  head: 46dfce8
+  archived: false
+  latestVersion: "v1.4.0"
+  latestRelease: "v1.4.0"
+  latestPrerelease: "v0.24"
+  collectedAt: 2027-01-02T06:55:43Z
+timeline:
+  created: 2018-12-08
+  lastCommit: 2027-01-01
+  lastVersion: 2026-12-30
+  lastRelease: 2026-12-30
+  lastPrerelease: 2021-01-20
+popularity:
+  star: 1233
+  watcher: 20
+  fork: 85
+  release: 36
+  contributor: 40
+  pullRequest: 124
+  issue: 144
+language:
+  Go: 252524
+  Shell: 9275
+  Nix: 1788
+  PowerShell: 1098
+  Makefile: 914
+  Nushell: 589
+totalBytes: 266188
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 4
+    mergedPR: 19
+    openPR: 3
+    closedIssue: 1
+    openIssue: 1
+    commit: 32
+  last60d:
+    since: 2026-11-03
+    release: 4
+    mergedPR: 20
+    openPR: 3
+    closedIssue: 3
+    openIssue: 1
+    commit: 34
+  last90d:
+    since: 2026-10-04
+    release: 4
+    mergedPR: 20
+    openPR: 3
+    closedIssue: 4
+    openIssue: 1
+    commit: 34
+  last180d:
+    since: 2026-07-06
+    release: 4
+    mergedPR: 20
+    openPR: 3
+    closedIssue: 6
+    openIssue: 2
+    commit: 36
+  last360d:
+    since: 2026-01-07
+    release: 5
+    mergedPR: 26
+    openPR: 3
+    closedIssue: 10
+    openIssue: 2
+    commit: 53
+  last720d:
+    since: 2025-01-12
+    release: 7
+    mergedPR: 43
+    openPR: 3
+    closedIssue: 22
+    openIssue: 4
+    commit: 153
+total:
+  release: 36
+  mergedPR: 103
+  openPR: 3
+  closedIssue: 119
+  openIssue: 25
+  commit: 1058
+---
+path: /home/runner/.x-repo/github.com/naggie/dstask
+collectedAt: 2027-01-02T06:55:45Z
+loc:
+  Go:
+    code: 7379
+    comments: 500
+    blanks: 1880
+    files: 54
+  Sh:
+    code: 163
+    comments: 62
+    blanks: 46
+    files: 4
+  Json:
+    code: 149
+    comments: 0
+    blanks: 0
+    files: 1
+  Nix:
+    code: 53
+    comments: 4
+    blanks: 7
+    files: 1
+  Zsh:
+    code: 36
+    comments: 0
+    blanks: 3
+    files: 1
+  Makefile:
+    code: 21
+    comments: 4
+    blanks: 6
+    files: 1
+  PowerShell:
+    code: 16
+    comments: 5
+    blanks: 6
+    files: 1
+  Fish:
+    code: 1
+    comments: 1
+    blanks: 2
+    files: 1
+  Markdown:
+    code: 0
+    comments: 470
+    blanks: 167
+    files: 5
+total:
+  code: 7859
+  comments: 1049
+  blanks: 2121
+  files: 69
+---
+date: "2026-12-28"
+repo:
+  name: github.com/naggie/dstask
+  commit: d3226254e259c8ee5e80b898b036f2c58c3c0c7c
+scorecard:
+  version: v5.7.0
+  commit: d7552fb3cdc05e9f6426177d3328887304fce554
+score: 5.1
+checks:
+  - name: Maintained
+    score: 10
+    reason: 30 commit(s) and 19 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Code-Review
+    score: 9
+    reason: Found 13/14 approved changesets -- score normalized to 9
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
+    details: null
+  - name: Token-Permissions
+    score: 0
+    reason: detected GitHub workflow tokens with excessive permissions
+    details:
+      - 'Warn: no topLevel permission defined: .github/workflows/ci.yml:1'
+      - 'Warn: topLevel ''contents'' permission set to ''write'': .github/workflows/release.yml:9'
+      - 'Info: no jobLevel write permissions found'
+  - name: Binary-Artifacts
+    score: 10
+    reason: no binaries found in the repo
+    details: null
+  - name: CII-Best-Practices
+    score: 0
+    reason: no effort to earn an OpenSSF best practices badge detected
+    details: null
+  - name: Security-Policy
+    score: 0
+    reason: security policy file not detected
+    details:
+      - 'Warn: no security policy file detected'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+      - 'Warn: no security file to analyze'
+  - name: Fuzzing
+    score: 0
+    reason: project is not fuzzed
+    details:
+      - 'Warn: no fuzzer integrations found'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: MIT License: LICENSE:0'
+  - name: Packaging
+    score: 10
+    reason: packaging workflow detected
+    details:
+      - 'Info: Project packages its releases by way of GitHub Actions.: .github/workflows/release.yml:11'
+  - name: Branch-Protection
+    score: -1
+    reason: 'internal error: error during branchesHandler.setup: internal error: some github tokens can''t read classic branch protection rules: https://github.com/ossf/scorecard-action/blob/main/docs/authentication/fine-grained-auth-token.md'
+    details: null
+  - name: Signed-Releases
+    score: 0
+    reason: Project has not signed or included provenance with any releases.
+    details:
+      - 'Warn: release artifact v1.4.0 not signed: https://api.github.com/repos/naggie/dstask/releases/503783154'
+      - 'Warn: release artifact v1.3.0 not signed: https://api.github.com/repos/naggie/dstask/releases/480406200'
+      - 'Warn: release artifact v1.2.0 not signed: https://api.github.com/repos/naggie/dstask/releases/479402488'
+      - 'Warn: release artifact v1.1.0 not signed: https://api.github.com/repos/naggie/dstask/releases/472881070'
+      - 'Warn: release artifact v1.0.1 not signed: https://api.github.com/repos/naggie/dstask/releases/275709834'
+      - 'Warn: release artifact v1.4.0 is not immutable: https://api.github.com/repos/naggie/dstask/releases/503783154'
+      - 'Warn: release artifact v1.3.0 is not immutable: https://api.github.com/repos/naggie/dstask/releases/480406200'
+      - 'Warn: release artifact v1.2.0 is not immutable: https://api.github.com/repos/naggie/dstask/releases/479402488'
+      - 'Warn: release artifact v1.1.0 is not immutable: https://api.github.com/repos/naggie/dstask/releases/472881070'
+      - 'Warn: release artifact v1.0.1 is not immutable: https://api.github.com/repos/naggie/dstask/releases/275709834'
+      - 'Warn: release artifact v1.4.0 does not have provenance: https://api.github.com/repos/naggie/dstask/releases/503783154'
+      - 'Warn: release artifact v1.3.0 does not have provenance: https://api.github.com/repos/naggie/dstask/releases/480406200'
+      - 'Warn: release artifact v1.2.0 does not have provenance: https://api.github.com/repos/naggie/dstask/releases/479402488'
+      - 'Warn: release artifact v1.1.0 does not have provenance: https://api.github.com/repos/naggie/dstask/releases/472881070'
+      - 'Warn: release artifact v1.0.1 does not have provenance: https://api.github.com/repos/naggie/dstask/releases/275709834'
+  - name: SAST
+    score: 0
+    reason: SAST tool is not run on all commits -- score normalized to 0
+    details:
+      - 'Warn: 0 commits out of 29 are checked with a SAST tool'
+  - name: Pinned-Dependencies
+    score: 0
+    reason: dependency not pinned by hash detected -- score normalized to 0
+    details:
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:54: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:57: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:76: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:81: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:11: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:16: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/ci.yml:21: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:30: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/ci.yml:35: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/ci.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:15: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/release.yml/master?enable=pin'
+      - 'Warn: GitHub-owned GitHubAction not pinned by hash: .github/workflows/release.yml:20: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/release.yml/master?enable=pin'
+      - 'Warn: third-party GitHubAction not pinned by hash: .github/workflows/release.yml:26: update your workflow using https://app.stepsecurity.io/secureworkflow/naggie/dstask/release.yml/master?enable=pin'
+      - 'Info:   0 out of   9 GitHub-owned GitHubAction dependencies pinned'
+      - 'Info:   0 out of   3 third-party GitHubAction dependencies pinned'
+---
