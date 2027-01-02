@@ -14,11 +14,11 @@ x install dstask
 
 ## Code insight
 
-Total: **7,721** lines of code across **61** files in the top 5 languages.
+Total: **7,818** lines of code across **61** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 7,282 | 496 | 1,864 | 54 |
+| Go | 7,379 | 500 | 1,880 | 54 |
 | Sh | 163 | 62 | 46 | 4 |
 | Json | 149 | 0 | 0 | 1 |
 | Nix | 53 | 4 | 7 | 1 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.4.0` (2026-12-30)
-- **Last commit**: 2026-12-31
+- **Last commit**: 2027-01-01
 - **Assets in release**: 11
 
 ## Popularity
 
-- **Stars**: 1,233 · **Forks**: 82 · **Open issues**: 144 · **Contributors**: 39
+- **Stars**: 1,233 · **Forks**: 85 · **Open issues**: 144 · **Contributors**: 40
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 102 · **Open PRs**: 2 · **Closed issues**: 118 · **Open issues**: 26 · **Commits**: 1056
+- **Releases**: 36 · **Merged PRs**: 103 · **Open PRs**: 3 · **Closed issues**: 119 · **Open issues**: 25 · **Commits**: 1058
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 4 | 18 | 2 | 1 | 1 | 31 |
-| last60d | 2026-11-02 | 4 | 19 | 2 | 3 | 1 | 33 |
-| 90d | 2026-10-03 | 4 | 19 | 2 | 4 | 1 | 33 |
-| last180d | 2026-07-05 | 4 | 19 | 2 | 6 | 2 | 35 |
-| 360d | 2026-01-06 | 5 | 25 | 2 | 10 | 2 | 52 |
-| last720d | 2025-01-11 | 7 | 42 | 2 | 22 | 4 | 151 |
+| 30d | 2026-12-03 | 4 | 19 | 3 | 1 | 1 | 32 |
+| last60d | 2026-11-03 | 4 | 20 | 3 | 3 | 1 | 34 |
+| 90d | 2026-10-04 | 4 | 20 | 3 | 4 | 1 | 34 |
+| last180d | 2026-07-06 | 4 | 20 | 3 | 6 | 2 | 36 |
+| 360d | 2026-01-07 | 5 | 26 | 3 | 10 | 2 | 53 |
+| last720d | 2025-01-12 | 7 | 43 | 3 | 22 | 4 | 153 |
 
 ## Release assets
 
@@ -90,4 +90,4 @@ Install metadata for dstask lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T07:26:10Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:56:07Z._
